@@ -1,0 +1,9 @@
+[Unit]
+Description=Jarvis evening text (sends once a day at the time set by text, default 8 PM)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/jarvis-sms/src
+ExecStart=/usr/bin/python3 %h/jarvis-sms/src/jarvis.py evening --scheduled
+TimeoutStartSec=900

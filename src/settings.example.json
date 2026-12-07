@@ -1,0 +1,32 @@
+{
+ "assistant_name": "Jarvis",
+ "household_name": "Rivera family",
+ "timezone": "America/New_York",
+ "admin": "alex",
+ "evening_to": "jordan",
+ "relationship": "Alex and Jordan are married.",
+ "people": {
+  "alex": {"name": "Alex", "number_env": "ALEX_NUMBER", "calendar": "calendar.alex"},
+  "jordan": {"name": "Jordan", "number_env": "JORDAN_NUMBER", "calendar": "calendar.jordan"}
+ },
+ "calendars": {
+  "calendar.jordan": {"label": "Jordan's calendar", "owner": "Jordan"},
+  "calendar.alex": {"label": "Alex's calendar", "owner": "Alex"},
+  "calendar.family": {"label": "family calendar", "owner": "family", "writable_name": "the family calendar"},
+  "calendar.kids": {"label": "kids' calendar", "owner": "kids", "writable_name": "the kids' calendar"},
+  "calendar.holidays_in_united_states": {"label": "holiday"}
+ },
+ "shared_calendars": {"family": "calendar.family", "kids": "calendar.kids"},
+ "home_assistant": {"url": "http://homeassistant.local:8123", "token_file": "~/.config/jarvis/ha_token"},
+ "weather_entity": "weather.home",
+ "dinner_helpers": [],
+ "reminders": {"script": "script.set_reminder", "todo": "todo.reminders"},
+ "llm_url": "http://127.0.0.1:8080/v1/chat/completions",
+ "twilio_env": "~/.config/jarvis/twilio.env",
+ "contact_card_url": "",
+ "skylight": {
+  "frame_id": "",
+  "dinner_category_id": "",
+  "token_source": {"file": "~/.config/jarvis/skylight_token"}
+ }
+}

@@ -1,0 +1,10 @@
+[Unit]
+Description=Jarvis evening text: check every 5 minutes, 3-10:55 PM
+# Use your own timezone here (same as settings.json "timezone").
+
+[Timer]
+OnCalendar=*-*-* 15..22:00/5:00 America/New_York
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

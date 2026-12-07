@@ -1,0 +1,7 @@
+src/settings.json
+src/state.json
+src/log/
+src/.lock
+*.vcf
+*.env
+__pycache__/
